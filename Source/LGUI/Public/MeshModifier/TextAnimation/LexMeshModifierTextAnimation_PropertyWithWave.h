@@ -2,6 +2,7 @@
 
 #pragma once
 
+#include "Containers/Ticker.h"
 #include "../LexMeshModifierTextAnimation.h"
 #include "LexMeshModifierTextAnimation_PropertyWithWave.generated.h"
 

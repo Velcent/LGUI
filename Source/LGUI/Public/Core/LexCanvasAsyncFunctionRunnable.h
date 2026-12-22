@@ -1,5 +1,9 @@
 #pragma once
 
+#include "HAL/Runnable.h"        // FRunnable
+#include "HAL/RunnableThread.h"  // FRunnableThread
+#include "Containers/Queue.h"    // TQueue, EQueueMode
+
 class FLexCanvasAsyncFunctionRunnable : FRunnable
 {
 public:

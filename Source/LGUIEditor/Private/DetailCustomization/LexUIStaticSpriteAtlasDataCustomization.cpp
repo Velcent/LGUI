@@ -81,14 +81,14 @@ void FLexUIStaticSpriteAtlasDataCustomization::CustomizeDetails(IDetailLayoutBui
 	FString DisplyTextureMipDataBufferSize;
 	if (TextureMipDataBufferSize_mb >= 1)
 	{
-		DisplyTextureMipDataBufferSize = FString::Printf(TEXT("%d.%d mb")
+		DisplyTextureMipDataBufferSize = FString::Printf(TEXT("%lld.%lld mb")
 			, FMath::FloorToInt(TextureMipDataBufferSize_mb)
 			, FMath::RoundToInt(FMath::Fractional(TextureMipDataBufferSize_mb) * 100)
 		);
 	}
 	else if (TextureMipDataBufferSize_kb >= 1)
 	{
-		DisplyTextureMipDataBufferSize = FString::Printf(TEXT("%d.%d kb")
+		DisplyTextureMipDataBufferSize = FString::Printf(TEXT("%lld.%lld kb")
 			, FMath::FloorToInt(TextureMipDataBufferSize_kb)
 			, FMath::RoundToInt(FMath::Fractional(TextureMipDataBufferSize_kb) * 100)
 		);

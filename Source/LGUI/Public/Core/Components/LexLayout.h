@@ -2,6 +2,8 @@
 
 #pragma once
 #include "CoreMinimal.h"
+#include "TextureResource.h"
+#include "Curves/CurveFloat.h"
 #include "LexWidget.h"
 #include "LexWidgetSubObjectBehaviour.h"
 #include "LexLayout.generated.h"

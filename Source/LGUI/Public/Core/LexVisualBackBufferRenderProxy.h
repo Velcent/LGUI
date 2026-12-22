@@ -6,6 +6,7 @@
 #include "LexUIRender/LexUIPostProcessVertex.h"
 #include "RHIStaticStates.h"
 #include "SceneTextures.h"
+#include "TextureResource.h"
 
 class ULexCanvas;
 class ULexVisualPostProcess;

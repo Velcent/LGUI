@@ -3,6 +3,7 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Components/SceneComponent.h"   // USceneComponent + EUpdateTransformFlags + ETeleportType
 #include "LexWidgetPresenterComponent.generated.h"
 
 class ULexWidget;

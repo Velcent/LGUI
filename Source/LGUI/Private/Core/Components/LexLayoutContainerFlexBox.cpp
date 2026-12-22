@@ -18,7 +18,7 @@ void ULexLayoutContainerFlexBox::CalculateLayout()
 #if LEXUI_LAYOUT_DEBUG
     if (auto LexUIManager = ULexUIManagerWorldSubsystem::GetInstance(GetWorld()))
     {
-        LexUIManager->IncreateLayoutCalculationCounter(FString::Printf(TEXT("%s_%d"), *this->GetPathDisplayName(GetWorld()), this));
+        LexUIManager->IncreateLayoutCalculationCounter(FString::Printf(TEXT("%s_%p"), *this->GetPathDisplayName(GetWorld()), this));
     }
 #endif
     

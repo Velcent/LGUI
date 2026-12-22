@@ -22,6 +22,7 @@
 #endif
 #include "Core/LexUISettings.h"
 #include "RenderGraphUtils.h"
+#include "RenderTargetPool.h"
 #include "ClearQuad.h"
 #include "RHIResourceUtils.h"
 #include "Core/LexUIMeshVertex.h"

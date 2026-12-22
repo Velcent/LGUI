@@ -29,7 +29,7 @@ protected:
 	/**
 	 * Return the absolute path of the XAML file.
 	 */
-	UFUNCTION(BlueprintImplementableEvent, BlueprintCallable, meta=(DisplayName="GetUIMLData"))
+	UFUNCTION(BlueprintImplementableEvent, BlueprintCallable, Category = "LexUIML", meta=(DisplayName="GetUIMLData"))
 	void ReceiveGetUIMLData(FString& XAMLFilePath, ULexUIMLResource*& XAMLResource)const;
 
 public:

@@ -25,6 +25,7 @@
 #include "Core/LexUIDataAsTexture.h"
 #include "Core/LexWidgetPresenterComponent.h"
 #include "Core/Components/LexBackBufferCopy.h"
+#include "Engine/GameViewportClient.h"
 
 
 #define LOCTEXT_NAMESPACE "LexCanvas"
@@ -281,7 +282,7 @@ void ULexCanvas::OnRegister()
 	}
 	if (DrawCallProcessingRunnable == nullptr)
 	{
-		DrawCallProcessingRunnable = MakeUnique<FLexCanvasDrawCallProcessingRunnable>(FString::Printf(TEXT("Name'%s'_ptr'%d'"), *GetWidget()->GetPathDisplayName(), this));
+		DrawCallProcessingRunnable = MakeUnique<FLexCanvasDrawCallProcessingRunnable>(FString::Printf(TEXT("Name'%s'_ptr'%p'"), *GetWidget()->GetPathDisplayName(), this));
 		DrawCallProcessingRunnable->Start();
 	}
 	if (TransformVerticesAsyncFunctionRunnable == nullptr)

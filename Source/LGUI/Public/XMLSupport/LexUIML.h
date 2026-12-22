@@ -49,25 +49,25 @@ public:
 	TSubclassOf<ULexUIMLBehaviour> GetTemplate(const FString& Key) const;
 
 private:
-	UPROPERTY(EditAnywhere, meta = (AllowPrivateAccess = true))
+	UPROPERTY(EditAnywhere, Category = "LexUIML", meta = (AllowPrivateAccess = true))
 	TMap<FString, TObjectPtr<UTexture>> Textures;
 
-	UPROPERTY(EditAnywhere, meta = (AllowPrivateAccess = true))
+	UPROPERTY(EditAnywhere, Category = "LexUIML", meta = (AllowPrivateAccess = true))
 	TMap<FString, TObjectPtr<ULexUISpriteData_BaseObject>> Sprites;
 
-	UPROPERTY(EditAnywhere, meta = (AllowPrivateAccess = true))
+	UPROPERTY(EditAnywhere, Category = "LexUIML", meta = (AllowPrivateAccess = true))
 	TMap<FString, TObjectPtr<UMaterialInterface>> Materials;
 
-	UPROPERTY(EditAnywhere, meta = (AllowPrivateAccess = true))
+	UPROPERTY(EditAnywhere, Category = "LexUIML", meta = (AllowPrivateAccess = true))
 	TMap<FString, FLexUIImageBrush> ImageBrushes;
 
-	UPROPERTY(EditAnywhere, meta = (AllowPrivateAccess = true))
+	UPROPERTY(EditAnywhere, Category = "LexUIML", meta = (AllowPrivateAccess = true))
 	TMap<FString, TObjectPtr<ULexUIFontData_BaseObject>> Fonts;
 	
-	UPROPERTY(EditAnywhere, meta = (AllowPrivateAccess = true))
+	UPROPERTY(EditAnywhere, Category = "LexUIML", meta = (AllowPrivateAccess = true))
 	TMap<FString, TObjectPtr<ULexUIPrefab>> Prefabs;
 	
-	UPROPERTY(EditAnywhere, meta = (AllowPrivateAccess = true))
+	UPROPERTY(EditAnywhere, Category = "LexUIML", meta = (AllowPrivateAccess = true))
 	TMap<FString, TSubclassOf<ULexUIMLBehaviour>> Templates;
 };
 

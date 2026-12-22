@@ -10,6 +10,7 @@
 #include "Core/Components/LexWidget.h"
 #include "Core/LexUIRender/LexUIPostProcessShaders.h"
 #include "Engine/TextureRenderTarget2D.h"
+#include "Materials/MaterialInstanceDynamic.h"
 
 ULexBackBufferCopy::ULexBackBufferCopy(const FObjectInitializer& ObjectInitializer) :Super(ObjectInitializer)
 {

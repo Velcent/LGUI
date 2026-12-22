@@ -2,6 +2,7 @@
 
 #include "Event/RaycasterSource/LexWorldSpaceRaycasterSource_World.h"
 #include "GameFramework/Actor.h"
+#include "Engine/World.h"
 
 bool ULexWorldSpaceRaycasterSource_World::GenerateRay(ULexPointerEventData* InPointerEventData, FVector& OutRayOrigin, FVector& OutRayDirection, FVector& OutRayEnd)
 {

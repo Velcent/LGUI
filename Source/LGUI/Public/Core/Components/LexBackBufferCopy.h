@@ -6,6 +6,8 @@
 #include "LexBackBufferCopy.generated.h"
 
 enum ETextureRenderTargetFormat : int;
+class FRDGBuilder;
+class FGlobalShaderMap;
 
 struct FLexBackBufferCopyFilterRenderProxy
 {

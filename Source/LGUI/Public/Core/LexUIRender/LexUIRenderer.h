@@ -7,6 +7,7 @@
 #include "RendererInterface.h"
 #include "RenderGraphUtils.h"
 #include "RenderResource.h"
+#include "RHIStaticStates.h"
 #include "Core/LexUIRender/ILexUIRendererPrimitive.h"
 
 class FLexUIGizmoMesh;

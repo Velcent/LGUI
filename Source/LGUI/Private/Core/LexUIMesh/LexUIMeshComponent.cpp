@@ -741,7 +741,7 @@ public:
 #if WITH_EDITOR
 					: (HitTestMaterialProxy != nullptr ? HitTestMaterialProxy : Section->Material->GetRenderProxy());
 #else
-					: Section->Material->GetRenderProxy());
+					: Section->Material->GetRenderProxy();
 #endif
 				
 

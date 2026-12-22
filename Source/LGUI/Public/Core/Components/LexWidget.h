@@ -4,6 +4,7 @@
 
 #include "LTweener.h"
 #include "Core/LexUIAnchorData.h"
+#include "Widgets/WidgetPixelSnapping.h"   // EWidgetPixelSnapping (SlateCore)
 #include "LexWidget.generated.h"
 
 class ULexWidgetSubObjectBehaviour;
@@ -163,13 +164,13 @@ private:
 #pragma endregion
 private:
 	/** Local space position */
-	UPROPERTY(BlueprintReadOnly, Getter, Setter, meta=(AllowPrivateAccess = true))
+	UPROPERTY(BlueprintReadOnly, Getter, Setter, Category = "Transform", meta=(AllowPrivateAccess = true))
 	FVector RelativeLocation = FVector::ZeroVector;
 	/** Local space rotation */
-	UPROPERTY(BlueprintReadOnly, Getter, Setter, meta = (AllowPrivateAccess = true))
+	UPROPERTY(BlueprintReadOnly, Getter, Setter, Category = "Transform", meta = (AllowPrivateAccess = true))
 	FQuat RelativeRotation = FQuat::Identity;
 	/** Local space scale */
-	UPROPERTY(BlueprintReadOnly, Getter, Setter, meta = (AllowPrivateAccess = true, AllowPreserveRatio))
+	UPROPERTY(BlueprintReadOnly, Getter, Setter, Category = "Transform", meta = (AllowPrivateAccess = true, AllowPreserveRatio))
 	FVector RelativeScale = FVector::OneVector;
 
 public:

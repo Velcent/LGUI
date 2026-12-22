@@ -15,6 +15,8 @@
 #if WITH_EDITOR
 #include "UObject/UnrealType.h"
 #endif
+#include "Engine/LocalPlayer.h"
+#include "Engine/Engine.h"
 
 
 

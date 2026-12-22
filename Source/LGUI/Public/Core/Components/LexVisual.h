@@ -5,6 +5,7 @@
 #include "LexWidgetSubObjectBehaviour.h"
 #include "LTweener.h"
 #include "Utils/LexUIUtils.h"
+#include "Engine/Texture.h"        // UTexture
 #include "LexVisual.generated.h"
 
 struct FLexUIHitResult;

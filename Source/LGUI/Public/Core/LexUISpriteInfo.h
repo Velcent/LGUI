@@ -3,6 +3,7 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Layout/Margin.h"   // FMargin
 #include "LexUISpriteInfo.generated.h"
 
 UENUM(BlueprintType, Category = "LexUI")

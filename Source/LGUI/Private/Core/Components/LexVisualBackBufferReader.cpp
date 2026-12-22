@@ -8,6 +8,8 @@
 #include "Core/LexVisualBackBufferRenderProxy.h"
 #include "Core/Components/LexWidget.h"
 #include "Kismet/GameplayStatics.h"
+#include "Engine/LocalPlayer.h"
+#include "Engine/GameViewportClient.h"
 
 
 ULexVisualBackBufferReader::ULexVisualBackBufferReader(const FObjectInitializer& ObjectInitializer) :Super(ObjectInitializer)

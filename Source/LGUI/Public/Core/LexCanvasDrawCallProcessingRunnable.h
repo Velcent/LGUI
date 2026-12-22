@@ -1,6 +1,9 @@
 // Copyright 2019-Present LexLiu. All Rights Reserved.
 
 #pragma once
+
+#include "HAL/Runnable.h"     // FRunnable
+#include "Containers/Queue.h" // TQueue
 #include "LexCanvasProcessingDrawCallData.h"
 
 class FLexCanvasDrawCallProcessingRunnable : public FRunnable

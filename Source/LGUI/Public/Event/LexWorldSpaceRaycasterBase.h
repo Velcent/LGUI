@@ -3,6 +3,7 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "GameFramework/Actor.h"
 #include "LexBaseRaycaster.h"
 #include "LexWorldSpaceRaycasterBase.generated.h"
 
